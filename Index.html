@@ -76,23 +76,23 @@ button.secondary{background:transparent;border:1px solid var(--line);color:var(-
 
   <section class="section card">
     <div class="sectionhead"><h3>💪 Motivasi hari ini</h3><span>🌿</span></div>
-    <p class="quote" id="quote">“Kamu tidak harus menaklukkan 30 hari sekaligus. Cukup menangkan hari ini.”</p>
-    <button class="secondary" id="newQuote">Motivasi lainnya</button>
-  </section>
-  <div class="foot">QUIT SMOKING • Progres tersimpan otomatis di browser perangkat ini.</div>
-</main>
-<script>
-const KEY='quitSmoking30_v1';
-const quotes=[
-'“Kamu tidak harus menaklukkan 30 hari sekaligus. Cukup menangkan hari ini.”',
-'“Keinginan merokok akan berlalu. Beri dirimu waktu dan alihkan perhatian.”',
-'“Setiap rupiah yang tidak dibelanjakan untuk rokok adalah pilihan untuk dirimu.”',
-'“Kalau hari ini terasa berat, istirahat sebentar—jangan menyerah.”',
-'“Kemajuan bukan tentang sempurna. Kemajuan adalah terus mencoba.”',
-'“Tarik napas, minum air, bergerak sebentar. Kamu bisa melewati dorongan ini.”'
+    < p   "quote" id = "quote" >“ Kamu tidak harus menaklukkan 30 hari sekaligus. Cukup menangkan hari ini. ”</ p >            
+    < button class = "secondary" id = "newQuote" > Motivasi lainnya </ button >   
+  </section>​​
+  < div class = "foot" > BERHENTI MEROKOK • Kemajuan tersimpan otomatis di browser perangkat ini. </div>​​          
+</main>​​
+<script>​​
+const KEY =' quitSmoking30_v1 '; 
+const quotes =[ 
+'“ Kamu tidak harus mengalahkan 30 hari sekaligus. Cukup menangkan hari ini. ”',          
+'" Keinginan merokok akan berlalu. Beri waktumu dan alihkan perhatian . "',         
+'“ Setiap rupiah yang tidak dibelanjakan untuk rokok adalah pilihan untuk dirimu sendiri. ”',          
+'“ Kalau hari ini terasa berat , istirahat sebentar — jangan menyerah. ”',       
+'" Kemajuan bukan tentang sempurna. Kemajuan adalah terus mencoba. ”',       
+'" Tarik napas , minum air , bergerak sebentar. Kamu bisa melewati dorongan ini. "'          
 ];
-let data={done:[],note:''};
-try{data={...data,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+let data ={ done :[], note :''}; 
+coba { data ={ ...data , ...JSON.parse ( localStorage.getItem ( KEY )||'{}')}} tangkap ( e ){}
 const $=id=>document.getElementById(id);
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
 function render(){
