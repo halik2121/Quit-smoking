@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b16">
+<title>QUIT SMOKING — 30 Hari</title>
+<style>
+:root{--bg:#071b16;--panel:#102820;--panel2:#16352b;--green:#39d98a;--mint:#b9f6d5;--muted:#9bb8aa;--line:#285044;--white:#f4fff8;--red:#ff827c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#174a36 0,transparent 35%),var(--bg);color:var(--white);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#55f0a0,#15945d);display:grid;place-items:center;color:#052218;font-size:24px;font-weight:900;box-shadow:0 8px 24px #1bd17c30}
+.eyebrow{font-size:11px;letter-spacing:2px;color:var(--mint);font-weight:800}.brand h1{font-size:19px;letter-spacing:1px;margin:1px 0 0}
+.pill{border:1px solid var(--line);border-radius:99px;padding:7px 10px;color:var(--mint);font-size:11px;font-weight:700}
+.hero{background:linear-gradient(135deg,#174b36,#102820 72%);border:1px solid #2b634b;border-radius:24px;padding:22px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #5ce5a022;border-radius:50%;right:-70px;top:-70px;box-shadow:0 0 0 24px #5ce5a010,0 0 0 48px #5ce5a008}
+.hero small{color:var(--mint);font-weight:800;letter-spacing:1.5px}.hero h2{font-size:27px;line-height:1.15;margin:8px 0}.hero p{color:#c1ddce;margin:0 0 18px;max-width:390px;font-size:14px}
+.progressrow{display:flex;align-items:end;justify-content:space-between;gap:12px}.big{font-size:38px;font-weight:850;letter-spacing:-2px}.big span{font-size:14px;color:var(--muted);letter-spacing:0;font-weight:600}
+.track{height:10px;background:#071b1680;border-radius:20px;overflow:hidden;margin-top:10px}.fill{height:100%;width:0;background:linear-gradient(90deg,#39d98a,#b9f6d5);border-radius:20px;transition:width .25s}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:14px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
+.stat .icon{font-size:19px}.stat strong{display:block;font-size:23px;margin:5px 0 0}.stat span{color:var(--muted);font-size:12px}
+.section{margin-top:24px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.section h3{margin:0;font-size:17px}.sub{color:var(--muted);font-size:12px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.day{border:1px solid var(--line);background:#0d241d;color:var(--white);border-radius:13px;padding:10px 4px;min-height:65px;text-align:center;cursor:pointer;font:inherit}.day b{display:block;font-size:15px}.day small{font-size:10px;color:var(--muted)}.day.done{background:#164b34;border-color:#39d98a;color:#caffdf}.day.done small{color:#a6ebc5}.day:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+label{display:block;color:var(--muted);font-size:12px;margin:12px 0 6px}input,textarea{width:100%;border:1px solid var(--line);border-radius:12px;background:#091f18;color:var(--white);padding:12px;font:inherit}textarea{min-height:82px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.money{font-size:25px;font-weight:850;color:var(--green);margin-top:5px}
+button.primary{background:var(--green);border:0;color:#062218;font-weight:850;border-radius:13px;padding:13px 16px;width:100%;margin-top:12px;font:inherit;cursor:pointer}
+button.secondary{background:transparent;border:1px solid var(--line);color:var(--mint);border-radius:12px;padding:10px 13px;font:inherit;cursor:pointer}
+.quote{color:var(--mint);font-size:15px;font-weight:650}.foot{text-align:center;color:#769789;font-size:11px;margin-top:25px}
+@media(min-width:560px){.days{grid-template-columns:repeat(6,1fr)}.stats{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand"><div class="logo">✓</div><div><div class="eyebrow">TANTANGAN 30 HARI</div><h1>QUIT SMOKING</h1></div></div>
+    <div class="pill">🚭 BEBAS ROKOK</div>
+  </header>
+
+  <section class="hero">
+    <small>LANGKAH KECIL, HIDUP LEBIH SEHAT</small>
+    <h2>Hari ini pilih<br>bebas rokok.</h2>
+    <p>Rayakan setiap hari yang berhasil kamu lewati. Tidak perlu sempurna—yang penting terus berusaha.</p>
+    <div class="progressrow"><div><div class="big" id="progressText">0<span> / 30 hari</span></div><div class="sub">Hari berhasil dicentang</div></div><div style="font-size:36px">🌱</div></div>
+    <div class="track"><div class="fill" id="progressBar"></div></div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><div class="icon">✅</div><strong id="doneCount">0</strong><span>Hari berhasil</span></div>
+    <div class="stat"><div class="icon">🎯</div><strong id="leftCount">30</strong><span>Hari tersisa</span></div>
+    <div class="stat"><div class="icon">🔥</div><strong id="streakCount">0</strong><span>Rentetan hari</span></div>
+    <div class="stat"><div class="icon">🏆</div><strong id="percentCount">0%</strong><span>Progres</span></div>
+  </section>
+
+  <section class="section">
+    <div class="sectionhead"><h3>Checklist 30 hari</h3><span class="sub">Ketuk hari yang berhasil</span></div>
+    <div class="days" id="days"></div>
+    <p class="sub">Centang hanya hari ketika kamu berhasil tidak merokok. Jika sempat terpeleset, jangan menyerah—mulai lagi dan lanjutkan.</p>
+  </section>
+
+  <section class="section card">
+    <div class="sectionhead"><h3>💰 Uang yang bisa dihemat</h3><span class="sub">Perkiraan 30 hari</span></div>
+    <div class="row">
+      <div><label for="price">Harga per bungkus (Rp)</label><input id="price" type="number" min="0" inputmode="numeric" value="30000"></div>
+      <div><label for="packs">Bungkus per hari</label><input id="packs" type="number" min="0" step="0.1" inputmode="decimal" value="1"></div>
+    </div>
+    <div class="money" id="saving">Rp900.000</div><div class="sub">Potensi penghematan jika tidak membeli rokok selama 30 hari.</div>
+  </section>
+
+  <section class="section card">
+    <div class="sectionhead"><h3>📝 Catatan perjuangan</h3><span class="sub">Tersimpan di perangkat ini</span></div>
+    <label for="note">Apa yang kamu rasakan atau apa targetmu hari ini?</label>
+    <textarea id="note" placeholder="Contoh: Saat ingin merokok, saya akan minum air dan berjalan sebentar..."></textarea>
+    <button class="primary" id="saveNote">Simpan catatan</button>
+    <div class="sub" id="noteStatus" aria-live="polite" style="margin-top:8px"></div>
+  </section>
+
+  <section class="section card">
+    <div class="sectionhead"><h3>💪 Motivasi hari ini</h3><span>🌿</span></div>
+    <p class="quote" id="quote">“Kamu tidak harus menaklukkan 30 hari sekaligus. Cukup menangkan hari ini.”</p>
+    <button class="secondary" id="newQuote">Motivasi lainnya</button>
+  </section>
+  <div class="foot">QUIT SMOKING • Progres tersimpan otomatis di browser perangkat ini.</div>
+</main>
+<script>
+const KEY='quitSmoking30_v1';
+const quotes=[
+'“Kamu tidak harus menaklukkan 30 hari sekaligus. Cukup menangkan hari ini.”',
+'“Keinginan merokok akan berlalu. Beri dirimu waktu dan alihkan perhatian.”',
+'“Setiap rupiah yang tidak dibelanjakan untuk rokok adalah pilihan untuk dirimu.”',
+'“Kalau hari ini terasa berat, istirahat sebentar—jangan menyerah.”',
+'“Kemajuan bukan tentang sempurna. Kemajuan adalah terus mencoba.”',
+'“Tarik napas, minum air, bergerak sebentar. Kamu bisa melewati dorongan ini.”'
+];
+let data={done:[],note:''};
+try{data={...data,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+const $=id=>document.getElementById(id);
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+function render(){
+ const days=$('days');days.innerHTML='';
+ for(let i=1;i<=30;i++){
+  const b=document.createElement('button');b.className='day'+(data.done.includes(i)?' done':'');
+  b.innerHTML=data.done.includes(i)?'✓<b>Hari '+i+'</b><small>Berhasil</small>':'<b>Hari '+i+'</b><small>Belum dicentang</small>';
+  b.setAttribute('aria-label','Hari '+i+(data.done.includes(i)?', berhasil. Ketuk untuk batal.':', belum dicentang. Ketuk jika berhasil.'));
+  b.addEventListener('click',()=>{data.done=data.done.includes(i)?data.done.filter(x=>x!==i):[...data.done,i].sort((a,b)=>a-b);persist();render()});
+  days.appendChild(b);
+ }
+ const n=data.done.length,p=Math.round(n/30*100);
+ $('progressText').innerHTML=n+'<span> / 30 hari</span>';$('progressBar').style.width=p+'%';
+ $('doneCount').textContent=n;$('leftCount').textContent=30-n;$('percentCount').textContent=p+'%';
+ let streak=0;for(let i=30;i>=1&&data.done.includes(i);i--)streak++;
+ $('streakCount').textContent=streak;
+}
+function calc(){const p=Math.max(0,Number($('price').value)||0),q=Math.max(0,Number($('packs').value)||0);$('saving').textContent='Rp'+Math.round(p*q*30).toLocaleString('id-ID')}
+$('price').addEventListener('input',calc);$('packs').addEventListener('input',calc);
+$('note').value=data.note||'';
+$('saveNote').addEventListener('click',()=>{data.note=$('note').value;persist();$('noteStatus').textContent='Catatan tersimpan ✓'});
+$('newQuote').addEventListener('click',()=>{$('quote').textContent=quotes[Math.floor(Math.random()*quotes.length)]});
+render();calc();
+</script>
+</body>
+</html>
